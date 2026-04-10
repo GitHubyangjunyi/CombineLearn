@@ -5,23 +5,15 @@ import PackageDescription
 
 let package = Package(
     name: "CombineLearn",
+	platforms: [.iOS(.v26), .macOS(.v26), .watchOS(.v26), .tvOS(.v26), .visionOS(.v26)],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
-        .library(
-            name: "CombineLearn",
-            targets: ["CombineLearn"]
-        ),
+        .library( name: "CombineLearn", targets: ["CombineLearn"]),
     ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
-        .target(
-            name: "CombineLearn"
-        ),
-        .testTarget(
-            name: "CombineLearnTests",
-            dependencies: ["CombineLearn"]
-        ),
+        .target(name: "CombineLearn"),
+        .testTarget(name: "CombineLearnTests", dependencies: ["CombineLearn"]),
     ],
     swiftLanguageModes: [.v6]
 )
+
+// MARK: - Combine: Asynchronous Programming With Swift - Kedeco
